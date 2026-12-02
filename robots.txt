@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://travelwithshankar.github.io/sitemap.xml
