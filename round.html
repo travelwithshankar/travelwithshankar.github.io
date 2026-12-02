@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en-IN" class="no-js">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Take a Round | India Travel Game | Travel Time</title>
+    <meta name="description" content="A little India travel game: tap any place on the map, fly or take a train there, learn a quick fact and fill your travel passport.">
+    <meta name="author" content="Shankar Saini">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#17434b">
+    <link rel="canonical" href="https://travelwithshankar.github.io/round.html">
+    <link rel="alternate" hreflang="en-in" href="https://travelwithshankar.github.io/round.html">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Travel Time">
+    <meta property="og:locale" content="en_IN">
+    <meta property="og:url" content="https://travelwithshankar.github.io/round.html">
+    <meta property="og:title" content="Take a Round | India Travel Game | Travel Time">
+    <meta property="og:description" content="A little India travel game: tap any place on the map, fly or take a train there, learn a quick fact and fill your travel passport.">
+    <meta property="og:image" content="https://travelwithshankar.github.io/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Travel Time: a personal India travel journal by Shankar Saini">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Take a Round | India Travel Game | Travel Time">
+    <meta name="twitter:description" content="A little India travel game: tap any place on the map, fly or take a train there, learn a quick fact and fill your travel passport.">
+    <meta name="twitter:image" content="https://travelwithshankar.github.io/og-image.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400;1,9..144,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Travel.css">
+    <script>document.documentElement.classList.remove('no-js')</script>
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://travelwithshankar.github.io/#site", "url": "https://travelwithshankar.github.io/", "name": "Travel Time", "inLanguage": "en-IN", "publisher": {"@id": "https://shankar-saini.github.io/#person"}}, {"@type": "WebPage", "@id": "https://travelwithshankar.github.io/round.html#page", "url": "https://travelwithshankar.github.io/round.html", "name": "Take a Round | India Travel Game | Travel Time", "description": "A little India travel game: tap any place on the map, fly or take a train there, learn a quick fact and fill your travel passport.", "inLanguage": "en-IN", "isPartOf": {"@id": "https://travelwithshankar.github.io/#site"}, "author": {"@id": "https://shankar-saini.github.io/#person"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Travel Time", "item": "https://travelwithshankar.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Take a Round", "item": "https://travelwithshankar.github.io/round.html"}]}]}
+    </script>
+</head>
+<body class="inner">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="header solid" id="top">
+        <div class="wrap navbar">
+            <a class="brand" href="./" aria-label="Travel Time, home">
+                <i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg></i>
+                <b style="font-weight:500">Travel <span>Time</span></b>
+            </a>
+            <button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span><span></span></button>
+            <nav>
+                <ul class="menu" id="menu">
+                    <li><a href="./">Home</a></li>
+                    <li><a href="places.html">Places to Explore</a></li>
+                    <li><a href="story.html">Our Story</a></li>
+                    <li><a href="round.html" aria-current="page">Take a Round</a></li>
+                    <li><a href="plan.html">Plan Your Trip</a></li>
+                    <li><a class="cta" href="contact.html">Travel With Me</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main id="main">
+        <div class="pagehead">
+            <div class="wrap">
+                <span class="eyebrow">Take a round</span>
+                <h1>Chalo, ek round <em>ghumte</em> hain</h1>
+                <p>Tap any dot on the map, or choose From and To. A plane or a train will take you there, and every new place goes into your passport.</p>
+            </div>
+        </div>
+        <section class="game" id="round">
+            <div class="wrap">
+                <div class="gm">
+                    <div class="mapbox">
+                        <svg id="map" viewBox="0 0 620 640" role="group" aria-label="Map of India with destinations. Tap any dot to travel there."></svg>
+                        <p class="maphint" id="hint">Tap any dot to take off ✈</p>
+                    </div>
+                    <aside class="pass" aria-live="polite">
+                        <div class="pass-top">
+                            <h3>Your Passport</h3>
+                            <span class="cnt"><b id="cnt">0</b>/<span id="tot">0</span> places</span>
+                        </div>
+                        <div class="bar"><i id="bar"></i></div>
+                        <div class="planner">
+                            <label>From<select id="from"></select></label>
+                            <label>To<select id="to"></select></label>
+                            <div class="modes" role="group" aria-label="How do you want to travel?">
+                                <button type="button" data-m="auto" aria-pressed="true">Auto</button>
+                                <button type="button" data-m="fly" aria-pressed="false">✈ Fly</button>
+                                <button type="button" data-m="train" aria-pressed="false">🚆 Train</button>
+                            </div>
+                            <button type="button" class="btn btn-clay" id="go">Let's go <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                        </div>
+                        <div class="info" id="info">
+                            <p class="idle">You are in <b>Jaipur</b>, where the journey starts. Tap any dot on the map, or pick From and To above.</p>
+                        </div>
+                        <ul class="chips" id="chips"></ul>
+                        <button type="button" class="reset" id="reset">Clear passport</button>
+                    </aside>
+                </div>
+                <noscript><p class="lead" style="margin-top:20px">This little game needs JavaScript. The destinations are all listed on the Places page.</p></noscript>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap">
+            <div class="f-grid">
+                <div>
+                    <a class="brand" href="./">Travel <span>Time</span></a>
+                    <p>A personal India travel journal by Shankar Saini. Ideas, places and stories for curious travellers.</p>
+                </div>
+                <div>
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="./">Home</a></li>
+                        <li><a href="places.html">Places to Explore</a></li>
+                        <li><a href="story.html">Our Story</a></li>
+                        <li><a href="round.html">Take a Round</a></li>
+                        <li><a href="plan.html">Plan Your Trip</a></li>
+                        <li><a href="contact.html">Travel With Me</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="https://shankar-saini.github.io/" rel="author">Shankar's Portfolio</a></li>
+                        <li><a href="https://shankar-saini.github.io/contact">Contact page</a></li>
+                        <li><a href="https://github.com/travelwithshankar/travelwithshankar.github.io" rel="noopener">Source on GitHub</a></li>
+                        <li><a href="https://traveltimebyshankar.wordpress.com/" rel="noopener">Travel Time on WordPress</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="f-bot">
+                <span>© 2026 Travel Time · A personal project by Shankar Saini</span>
+                <span>Not a registered travel agency or tour operator. No trips, bookings or companions are sold or guaranteed.</span>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="game.js"></script>
+</body>
+
+</html>
